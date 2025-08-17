@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toDoList">
+        <h1 class="title">Just do it.</h1>
+        <div class="input">
+            <input id="input" type="text" placeholder="What do you need to do?">
+            <button id="submit" title="Add new task">ADD</button>
+            <div class="deleteAll">
+                <i class="fa-solid fa-broom deleteAllDone" title="Delete all completed tasks"></i>
+            </div>
+        </div>
+        <div class="tasksContainer"></div>
+        <i class="fa-regular fa-circle-up scrollToTop" title="Back To Top"></i>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
